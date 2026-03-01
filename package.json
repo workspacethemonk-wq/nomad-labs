@@ -1,0 +1,14 @@
+{
+  "name": "thenomadlabs",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "packages/agents/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=apps/web",
+    "dev:api": "npm run start:dev --workspace=apps/api",
+    "build": "npm run build --workspaces"
+  }
+}
